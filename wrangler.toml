@@ -1,0 +1,5 @@
+name = "xiuxian-game"
+compatibility_date = "2026-12-05"
+
+[assets]
+directory = "."
